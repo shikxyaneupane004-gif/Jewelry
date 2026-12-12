@@ -1,2 +1,2621 @@
-<h1>Discover elegant jewelry that adds beauty and sparkle to every moment.</h1>
-<h1>Discover timeless, elegant jewelry that makes every moment shine.</h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aurelia Jewelry Nepal - Discover timeless elegance, modern jewelry and beautiful accessories.">
+    <meta name="keywords" content="Aurelia Jewelry, Nepal Jewelry, Gold Jewelry, Silver Jewelry, Fashion Accessories">
+    <meta name="author" content="Aurelia Jewelry">
+    <title>Aurelia Jewelry | Timeless Elegance</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Main CSS -->
+    <style>
+
+    /* ==========================================
+       01. GLOBAL SETTINGS
+    ========================================== */
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        scroll-behavior: smooth;
+    }
+
+    :root {
+        --gold: #b89146;
+        --dark-gold: #927039;
+        --light-gold: #e8d4a9;
+        --cream: #fbf8f1;
+        --white: #ffffff;
+        --black: #24211d;
+        --gray: #77736c;
+        --light-gray: #eeeae2;
+        --dark: #302b24;
+        --font-heading: 'Playfair Display', serif;
+        --font-body: 'DM Sans', sans-serif;
+    }
+
+    body {
+        font-family: var(--font-body);
+        background: var(--cream);
+        color: var(--black);
+        line-height: 1.6;
+        overflow-x: hidden;
+    }
+
+    a {
+        text-decoration: none;
+        color: inherit;
+    }
+
+    button {
+        font-family: var(--font-body);
+        cursor: pointer;
+    }
+
+    img {
+        display: block;
+        max-width: 100%;
+    }
+
+    .container {
+        width: 90%;
+        max-width: 1250px;
+        margin: auto;
+    }
+
+    .section-title {
+        font-family: var(--font-heading);
+        font-size: 42px;
+        font-weight: 500;
+        text-align: center;
+        margin-bottom: 12px;
+    }
+
+    .section-subtitle {
+        text-align: center;
+        color: var(--gray);
+        font-size: 14px;
+        margin-bottom: 45px;
+    }
+
+    .gold-text {
+        color: var(--gold);
+    }
+
+    .section-padding {
+        padding: 90px 0;
+    }
+
+
+    /* ==========================================
+       02. TOP ANNOUNCEMENT BAR
+    ========================================== */
+
+    .announcement {
+        background: var(--dark);
+        color: var(--white);
+        text-align: center;
+        padding: 10px;
+        font-size: 12px;
+        letter-spacing: 1.5px;
+    }
+
+    .announcement span {
+        color: var(--light-gold);
+        font-weight: 600;
+    }
+
+
+    /* ==========================================
+       03. HEADER AND NAVIGATION
+    ========================================== */
+
+    header {
+        background: rgba(251, 248, 241, 0.97);
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        border-bottom: 1px solid var(--light-gray);
+    }
+
+    .navbar {
+        height: 85px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .logo {
+        font-family: var(--font-heading);
+        font-size: 30px;
+        color: var(--dark);
+        font-weight: 600;
+        letter-spacing: 1px;
+    }
+
+    .logo span {
+        color: var(--gold);
+    }
+
+    .logo small {
+        display: block;
+        font-family: var(--font-body);
+        font-size: 9px;
+        text-align: center;
+        letter-spacing: 5px;
+        color: var(--gray);
+        margin-top: -7px;
+    }
+
+    .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 30px;
+        list-style: none;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+        font-weight: 600;
+        transition: 0.3s;
+    }
+
+    .nav-links a:hover {
+        color: var(--gold);
+    }
+
+    .nav-icons {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .nav-icons button {
+        border: none;
+        background: transparent;
+        font-size: 18px;
+        color: var(--dark);
+        position: relative;
+    }
+
+    .cart-count {
+        position: absolute;
+        top: -10px;
+        right: -10px;
+        background: var(--gold);
+        color: white;
+        font-size: 9px;
+        width: 17px;
+        height: 17px;
+        border-radius: 50%;
+        display: grid;
+        place-items: center;
+    }
+
+    .menu-toggle {
+        display: none;
+        font-size: 23px;
+        border: none;
+        background: none;
+    }
+
+
+    /* ==========================================
+       04. HERO SECTION
+    ========================================== */
+
+    .hero {
+        min-height: 650px;
+        background:
+            linear-gradient(
+                90deg,
+                rgba(25, 21, 16, 0.75),
+                rgba(25, 21, 16, 0.10)
+            ),
+            url('https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=1800')
+            center/cover no-repeat;
+        display: flex;
+        align-items: center;
+        color: var(--white);
+    }
+
+    .hero-content {
+        max-width: 600px;
+        padding: 60px 0;
+    }
+
+    .hero-label {
+        color: var(--light-gold);
+        font-size: 12px;
+        letter-spacing: 5px;
+        margin-bottom: 20px;
+    }
+
+    .hero h1 {
+        font-family: var(--font-heading);
+        font-size: clamp(45px, 6vw, 75px);
+        line-height: 1.12;
+        font-weight: 500;
+        margin-bottom: 25px;
+    }
+
+    .hero p {
+        font-size: 15px;
+        max-width: 450px;
+        color: #eee8dc;
+        margin-bottom: 35px;
+    }
+
+    .btn {
+        display: inline-block;
+        background: var(--gold);
+        color: white;
+        border: 1px solid var(--gold);
+        padding: 14px 32px;
+        font-size: 12px;
+        letter-spacing: 1.5px;
+        font-weight: 600;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        background: transparent;
+        color: var(--gold);
+    }
+
+    .btn-light {
+        background: transparent;
+        border-color: white;
+        color: white;
+        margin-left: 10px;
+    }
+
+    .btn-light:hover {
+        background: white;
+        color: var(--dark);
+    }
+
+
+    /* ==========================================
+       05. FEATURES
+    ========================================== */
+
+    .features {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        background: white;
+        padding: 35px 5%;
+        gap: 20px;
+    }
+
+    .feature {
+        text-align: center;
+    }
+
+    .feature i {
+        color: var(--gold);
+        font-size: 24px;
+        margin-bottom: 10px;
+    }
+
+    .feature h4 {
+        font-family: var(--font-heading);
+        font-size: 17px;
+        font-weight: 500;
+    }
+
+    .feature p {
+        font-size: 11px;
+        color: var(--gray);
+    }
+
+
+    /* ==========================================
+       06. CATEGORY SECTION
+    ========================================== */
+
+    .categories {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+    }
+
+    .category-card {
+        position: relative;
+        overflow: hidden;
+        height: 340px;
+        cursor: pointer;
+    }
+
+    .category-card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: 0.6s;
+    }
+
+    .category-card:hover img {
+        transform: scale(1.08);
+    }
+
+    .category-overlay {
+        position: absolute;
+        bottom: 0;
+        width: 100%;
+        padding: 35px 15px 20px;
+        text-align: center;
+        color: white;
+        background: linear-gradient(transparent, rgba(0,0,0,0.75));
+    }
+
+    .category-overlay h3 {
+        font-family: var(--font-heading);
+        font-size: 25px;
+    }
+
+    .category-overlay p {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+
+    /* ==========================================
+       07. PRODUCTS SECTION
+    ========================================== */
+
+    .products {
+        background: #f5f0e7;
+    }
+
+    .product-filter {
+        display: flex;
+        justify-content: center;
+        gap: 12px;
+        flex-wrap: wrap;
+        margin-bottom: 35px;
+    }
+
+    .filter-btn {
+        background: transparent;
+        border: 1px solid var(--light-gray);
+        padding: 10px 22px;
+        font-size: 12px;
+        transition: 0.3s;
+    }
+
+    .filter-btn.active,
+    .filter-btn:hover {
+        background: var(--dark);
+        color: white;
+    }
+
+    .product-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 25px;
+    }
+
+    .product-card {
+        background: white;
+        position: relative;
+        transition: 0.3s;
+    }
+
+    .product-card:hover {
+        transform: translateY(-7px);
+        box-shadow: 0 10px 30px rgba(0,0,0,0.07);
+    }
+
+    .product-image {
+        height: 270px;
+        position: relative;
+        overflow: hidden;
+        background: #eee9df;
+    }
+
+    .product-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: 0.5s;
+    }
+
+    .product-card:hover .product-image img {
+        transform: scale(1.06);
+    }
+
+    .product-tag {
+        position: absolute;
+        top: 12px;
+        left: 12px;
+        background: var(--gold);
+        color: white;
+        font-size: 9px;
+        padding: 5px 10px;
+        letter-spacing: 1px;
+    }
+
+    .wishlist {
+        position: absolute;
+        top: 12px;
+        right: 12px;
+        width: 33px;
+        height: 33px;
+        background: white;
+        border: none;
+        border-radius: 50%;
+        color: var(--dark);
+    }
+
+    .wishlist.liked {
+        color: #c0394b;
+    }
+
+    .product-info {
+        padding: 18px;
+    }
+
+    .product-info h3 {
+        font-family: var(--font-heading);
+        font-size: 18px;
+        font-weight: 500;
+    }
+
+    .product-info p {
+        color: var(--gray);
+        font-size: 11px;
+        margin: 5px 0;
+    }
+
+    .price {
+        color: var(--dark-gold);
+        font-weight: 700;
+        font-size: 15px;
+        margin: 10px 0;
+    }
+
+    .add-cart {
+        width: 100%;
+        padding: 11px;
+        background: var(--dark);
+        color: white;
+        border: none;
+        font-size: 11px;
+        letter-spacing: 1px;
+        transition: 0.3s;
+    }
+
+    .add-cart:hover {
+        background: var(--gold);
+    }
+
+
+    /* ==========================================
+       08. MODERN ACCESSORIES
+    ========================================== */
+
+    .modern-section {
+        background: white;
+    }
+
+    .modern-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 25px;
+    }
+
+    .modern-card {
+        background: var(--cream);
+        overflow: hidden;
+    }
+
+    .modern-card img {
+        height: 280px;
+        width: 100%;
+        object-fit: cover;
+        transition: 0.5s;
+    }
+
+    .modern-card:hover img {
+        transform: scale(1.05);
+    }
+
+    .modern-info {
+        padding: 25px;
+        text-align: center;
+    }
+
+    .modern-info h3 {
+        font-family: var(--font-heading);
+        font-size: 22px;
+    }
+
+    .modern-info p {
+        color: var(--gray);
+        font-size: 12px;
+        margin: 10px 0 20px;
+    }
+
+
+    /* ==========================================
+       09. BRAND STORY
+    ========================================== */
+
+    .story {
+        background: var(--dark);
+        color: white;
+    }
+
+    .story-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        gap: 60px;
+    }
+
+    .story-image img {
+        height: 480px;
+        width: 100%;
+        object-fit: cover;
+    }
+
+    .story-content .small-title {
+        color: var(--light-gold);
+        letter-spacing: 4px;
+        font-size: 11px;
+    }
+
+    .story-content h2 {
+        font-family: var(--font-heading);
+        font-size: 42px;
+        font-weight: 500;
+        margin: 20px 0;
+    }
+
+    .story-content p {
+        color: #c8c0b4;
+        font-size: 14px;
+        margin-bottom: 18px;
+    }
+
+
+    /* ==========================================
+       10. NEPALI HERITAGE SECTION
+    ========================================== */
+
+    .heritage {
+        background: #f2e9dc;
+        text-align: center;
+    }
+
+    .heritage-content {
+        max-width: 750px;
+        margin: auto;
+    }
+
+    .heritage h2 {
+        font-family: var(--font-heading);
+        font-size: 40px;
+        margin-bottom: 20px;
+    }
+
+    .heritage p {
+        color: #71685e;
+        font-size: 14px;
+        line-height: 2;
+    }
+
+
+    /* ==========================================
+       11. SPECIAL COLLECTION BANNER
+    ========================================== */
+
+    .collection-banner {
+        min-height: 400px;
+        background:
+            linear-gradient(rgba(0,0,0,0.45),rgba(0,0,0,0.45)),
+            url('https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=1600')
+            center/cover;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        color: white;
+    }
+
+    .collection-banner h2 {
+        font-family: var(--font-heading);
+        font-size: 48px;
+        margin-bottom: 15px;
+    }
+
+    .collection-banner p {
+        margin-bottom: 25px;
+    }
+
+
+    /* ==========================================
+       12. TESTIMONIALS
+    ========================================== */
+
+    .testimonials {
+        background: white;
+        text-align: center;
+    }
+
+    .testimonial-box {
+        max-width: 700px;
+        margin: auto;
+        padding: 35px;
+        background: var(--cream);
+    }
+
+    .testimonial-box i {
+        color: var(--gold);
+        font-size: 25px;
+        margin-bottom: 20px;
+    }
+
+    .testimonial-box p {
+        font-family: var(--font-heading);
+        font-size: 21px;
+        font-style: italic;
+        margin-bottom: 20px;
+    }
+
+    .testimonial-box h4 {
+        font-size: 13px;
+    }
+
+    .stars {
+        color: var(--gold);
+        margin-bottom: 15px;
+    }
+
+
+    /* ==========================================
+       13. NEWSLETTER
+    ========================================== */
+
+    .newsletter {
+        background: var(--dark);
+        color: white;
+        text-align: center;
+        padding: 70px 20px;
+    }
+
+    .newsletter h2 {
+        font-family: var(--font-heading);
+        font-size: 36px;
+        margin-bottom: 12px;
+    }
+
+    .newsletter p {
+        color: #c9c2b8;
+        font-size: 13px;
+        margin-bottom: 25px;
+    }
+
+    .newsletter-form {
+        display: flex;
+        max-width: 480px;
+        margin: auto;
+    }
+
+    .newsletter-form input {
+        flex: 1;
+        padding: 15px;
+        border: none;
+        outline: none;
+    }
+
+    .newsletter-form button {
+        background: var(--gold);
+        color: white;
+        border: none;
+        padding: 15px 25px;
+    }
+
+
+    /* ==========================================
+       14. CONTACT SECTION
+    ========================================== */
+
+    .contact-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 50px;
+    }
+
+    .contact-details h3 {
+        font-family: var(--font-heading);
+        font-size: 30px;
+        margin-bottom: 20px;
+    }
+
+    .contact-details p {
+        font-size: 13px;
+        color: var(--gray);
+        margin-bottom: 20px;
+    }
+
+    .contact-item {
+        display: flex;
+        gap: 15px;
+        align-items: center;
+        margin: 22px 0;
+    }
+
+    .contact-item i {
+        color: var(--gold);
+        font-size: 19px;
+        width: 25px;
+    }
+
+    .contact-item span {
+        font-size: 13px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        width: 100%;
+        padding: 15px;
+        border: 1px solid var(--light-gray);
+        margin-bottom: 15px;
+        outline: none;
+        background: white;
+        font-family: var(--font-body);
+    }
+
+    .contact-form textarea {
+        height: 130px;
+        resize: vertical;
+    }
+
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+        border-color: var(--gold);
+    }
+
+
+    /* ==========================================
+       15. FOOTER
+    ========================================== */
+
+    footer {
+        background: #201e1a;
+        color: white;
+        padding: 65px 0 20px;
+    }
+
+    .footer-grid {
+        display: grid;
+        grid-template-columns: 2fr 1fr 1fr 1fr;
+        gap: 40px;
+        margin-bottom: 45px;
+    }
+
+    .footer-logo {
+        font-family: var(--font-heading);
+        font-size: 29px;
+        margin-bottom: 15px;
+    }
+
+    .footer-logo span {
+        color: var(--gold);
+    }
+
+    .footer-about p {
+        color: #aaa39a;
+        font-size: 12px;
+        max-width: 300px;
+        line-height: 2;
+    }
+
+    .footer-column h4 {
+        font-family: var(--font-heading);
+        font-size: 19px;
+        margin-bottom: 20px;
+    }
+
+    .footer-column ul {
+        list-style: none;
+    }
+
+    .footer-column li {
+        margin-bottom: 12px;
+    }
+
+    .footer-column a {
+        font-size: 12px;
+        color: #aaa39a;
+        transition: 0.3s;
+    }
+
+    .footer-column a:hover {
+        color: var(--gold);
+    }
+
+    .social-links {
+        display: flex;
+        gap: 15px;
+        margin-top: 20px;
+    }
+
+    .social-links a {
+        width: 35px;
+        height: 35px;
+        border: 1px solid #625c51;
+        border-radius: 50%;
+        display: grid;
+        place-items: center;
+        transition: 0.3s;
+    }
+
+    .social-links a:hover {
+        background: var(--gold);
+        border-color: var(--gold);
+    }
+
+    .copyright {
+        text-align: center;
+        border-top: 1px solid #49443d;
+        padding-top: 20px;
+        color: #aaa39a;
+        font-size: 11px;
+    }
+
+
+    /* ==========================================
+       16. CART SIDEBAR
+    ========================================== */
+
+    .cart-overlay {
+        position: fixed;
+        inset: 0;
+        background: rgba(0,0,0,0.5);
+        z-index: 2000;
+        visibility: hidden;
+        opacity: 0;
+        transition: 0.3s;
+    }
+
+    .cart-overlay.show {
+        visibility: visible;
+        opacity: 1;
+    }
+
+    .cart-sidebar {
+        position: absolute;
+        right: -420px;
+        top: 0;
+        height: 100%;
+        width: min(400px, 90%);
+        background: white;
+        padding: 25px;
+        transition: 0.4s;
+        overflow-y: auto;
+    }
+
+    .cart-overlay.show .cart-sidebar {
+        right: 0;
+    }
+
+    .cart-header {
+        display: flex;
+        justify-content: space-between;
+        border-bottom: 1px solid var(--light-gray);
+        padding-bottom: 20px;
+    }
+
+    .cart-header h3 {
+        font-family: var(--font-heading);
+        font-size: 25px;
+    }
+
+    .close-cart {
+        border: none;
+        background: transparent;
+        font-size: 23px;
+    }
+
+    .cart-items {
+        padding: 20px 0;
+    }
+
+    .cart-item {
+        display: flex;
+        justify-content: space-between;
+        padding: 15px 0;
+        border-bottom: 1px solid var(--light-gray);
+        font-size: 13px;
+    }
+
+    .remove-item {
+        color: #b44;
+        border: none;
+        background: none;
+    }
+
+    .cart-total {
+        font-weight: 700;
+        font-size: 17px;
+        margin: 20px 0;
+    }
+
+
+    /* ==========================================
+       17. TOAST MESSAGE
+    ========================================== */
+
+    .toast {
+        position: fixed;
+        bottom: 25px;
+        right: 25px;
+        background: var(--dark);
+        color: white;
+        padding: 15px 25px;
+        font-size: 13px;
+        z-index: 3000;
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(20px);
+        transition: 0.3s;
+    }
+
+    .toast.show {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+
+
+    /* ==========================================
+       18. BACK TO TOP
+    ========================================== */
+
+    .back-to-top {
+        position: fixed;
+        bottom: 25px;
+        left: 25px;
+        background: var(--gold);
+        color: white;
+        border: none;
+        width: 42px;
+        height: 42px;
+        border-radius: 50%;
+        display: none;
+        z-index: 500;
+    }
+
+    .back-to-top.show {
+        display: block;
+    }
+
+
+    /* ==========================================
+       19. RESPONSIVE DESIGN
+    ========================================== */
+
+    @media(max-width: 1000px) {
+
+        .product-grid {
+            grid-template-columns: repeat(3, 1fr);
+        }
+
+        .categories {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        .footer-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        .nav-links {
+            gap: 15px;
+        }
+    }
+
+    @media(max-width: 768px) {
+
+        .navbar {
+            height: 70px;
+        }
+
+        .menu-toggle {
+            display: block;
+        }
+
+        .nav-links {
+            position: absolute;
+            top: 70px;
+            left: 0;
+            width: 100%;
+            background: var(--cream);
+            flex-direction: column;
+            padding: 25px;
+            display: none;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+        }
+
+        .nav-links.active {
+            display: flex;
+        }
+
+        .hero {
+            min-height: 540px;
+            background-position: 60% center;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+        }
+
+        .features {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        .product-grid {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+        }
+
+        .product-image {
+            height: 210px;
+        }
+
+        .modern-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .story-grid {
+            grid-template-columns: 1fr;
+            gap: 30px;
+        }
+
+        .story-image img {
+            height: 350px;
+        }
+
+        .contact-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .footer-grid {
+            grid-template-columns: 1fr 1fr;
+        }
+
+        .section-title {
+            font-size: 32px;
+        }
+    }
+
+    @media(max-width: 480px) {
+
+        .logo {
+            font-size: 23px;
+        }
+
+        .nav-icons {
+            gap: 12px;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+        }
+
+        .categories {
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+
+        .category-card {
+            height: 230px;
+        }
+
+        .product-grid {
+            grid-template-columns: 1fr 1fr;
+        }
+
+        .product-image {
+            height: 175px;
+        }
+
+        .product-info {
+            padding: 10px;
+        }
+
+        .product-info h3 {
+            font-size: 15px;
+        }
+
+        .footer-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .newsletter-form {
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .collection-banner h2 {
+            font-size: 35px;
+        }
+
+        .section-padding {
+            padding: 60px 0;
+        }
+    }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- ==========================================
+         ANNOUNCEMENT BAR
+    ========================================== -->
+
+    <div class="announcement">
+        ✨ <span>WELCOME TO AURELIA JEWELRY</span> |
+        FREE DELIVERY ON SELECTED ORDERS IN NEPAL ✨
+    </div>
+
+
+    <!-- ==========================================
+         HEADER
+    ========================================== -->
+
+    <header>
+
+        <div class="container navbar">
+
+            <a href="#home" class="logo">
+                AURELIA<span>.</span>
+                <small>JEWELRY</small>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+
+                <li><a href="#home">HOME</a></li>
+
+                <li><a href="#categories">COLLECTIONS</a></li>
+
+                <li><a href="#products">JEWELRY</a></li>
+
+                <li><a href="#modern">ACCESSORIES</a></li>
+
+                <li><a href="#story">ABOUT US</a></li>
+
+                <li><a href="#contact">CONTACT</a></li>
+
+            </ul>
+
+            <div class="nav-icons">
+
+                <button aria-label="Search" onclick="searchProducts()">
+                    <i class="fas fa-search"></i>
+                </button>
+
+                <button aria-label="Wishlist" onclick="showToast('Explore your favorite jewelry!')">
+                    <i class="far fa-heart"></i>
+                </button>
+
+                <button aria-label="Shopping cart" id="openCart">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- ==========================================
+         HERO
+    ========================================== -->
+
+    <section class="hero" id="home">
+
+        <div class="container">
+
+            <div class="hero-content">
+
+                <p class="hero-label">
+                    THE ART OF TIMELESS BEAUTY
+                </p>
+
+                <h1>
+                    Jewelry That
+                    Tells Your
+                    <span class="gold-text">Story.</span>
+                </h1>
+
+                <p>
+                    Discover the beauty of timeless jewelry.
+                    From elegant everyday accessories to
+                    statement pieces, find something that
+                    reflects your unique personality.
+                </p>
+
+                <a href="#products" class="btn">
+                    SHOP COLLECTION
+                </a>
+
+                <a href="#story" class="btn btn-light">
+                    OUR STORY
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         FEATURES
+    ========================================== -->
+
+    <section class="features">
+
+        <div class="feature">
+            <i class="fas fa-gem"></i>
+            <h4>Elegant Designs</h4>
+            <p>Beautiful pieces for every style.</p>
+        </div>
+
+        <div class="feature">
+            <i class="fas fa-box-open"></i>
+            <h4>Beautiful Packaging</h4>
+            <p>Perfect for gifting and celebrations.</p>
+        </div>
+
+        <div class="feature">
+            <i class="fas fa-truck"></i>
+            <h4>Nepal Delivery</h4>
+            <p>Delivery options across Nepal.</p>
+        </div>
+
+        <div class="feature">
+            <i class="fas fa-heart"></i>
+            <h4>Made With Love</h4>
+            <p>Style and beauty in every detail.</p>
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         CATEGORIES
+    ========================================== -->
+
+    <section class="section-padding" id="categories">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                Explore Our <span class="gold-text">Collections</span>
+            </h2>
+
+            <p class="section-subtitle">
+                Find the perfect jewelry for every occasion.
+            </p>
+
+            <div class="categories">
+
+                <a href="#products" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=600" alt="Gold jewelry">
+                    <div class="category-overlay">
+                        <h3>Gold Collection</h3>
+                        <p>TIMELESS ELEGANCE</p>
+                    </div>
+                </a>
+
+                <a href="#products" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=600" alt="Silver jewelry">
+                    <div class="category-overlay">
+                        <h3>Silver Collection</h3>
+                        <p>CLASSIC BEAUTY</p>
+                    </div>
+                </a>
+
+                <a href="#products" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=600" alt="Necklaces">
+                    <div class="category-overlay">
+                        <h3>Necklaces</h3>
+                        <p>EVERYDAY LUXURY</p>
+                    </div>
+                </a>
+
+                <a href="#products" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=600" alt="Rings">
+                    <div class="category-overlay">
+                        <h3>Rings</h3>
+                        <p>BEAUTY IN DETAILS</p>
+                    </div>
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         PRODUCTS
+    ========================================== -->
+
+    <section class="section-padding products" id="products">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                Our <span class="gold-text">Best Sellers</span>
+            </h2>
+
+            <p class="section-subtitle">
+                Discover the pieces everyone loves.
+            </p>
+
+            <div class="product-filter">
+
+                <button class="filter-btn active" data-filter="all">
+                    All Products
+                </button>
+
+                <button class="filter-btn" data-filter="necklace">
+                    Necklaces
+                </button>
+
+                <button class="filter-btn" data-filter="ring">
+                    Rings
+                </button>
+
+                <button class="filter-btn" data-filter="earring">
+                    Earrings
+                </button>
+
+                <button class="filter-btn" data-filter="bracelet">
+                    Bracelets
+                </button>
+
+            </div>
+
+            <div class="product-grid" id="productGrid">
+
+                <!-- Product 1 -->
+
+                <div class="product-card" data-category="necklace">
+
+                    <div class="product-image">
+                        <span class="product-tag">BEST SELLER</span>
+
+                        <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=600" alt="Golden necklace">
+
+                        <button class="wishlist" onclick="toggleWishlist(this)">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+
+                    <div class="product-info">
+                        <h3>Golden Elegance Necklace</h3>
+                        <p>Elegant everyday collection</p>
+                        <div class="price">NPR 2,499</div>
+                        <button class="add-cart" onclick="addToCart('Golden Elegance Necklace',2499)">
+                            ADD TO CART
+                        </button>
+                    </div>
+
+                </div>
+
+
+                <!-- Product 2 -->
+
+                <div class="product-card" data-category="ring">
+
+                    <div class="product-image">
+                        <span class="product-tag">NEW</span>
+
+                        <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=600" alt="Gold ring">
+
+                        <button class="wishlist" onclick="toggleWishlist(this)">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+
+                    <div class="product-info">
+                        <h3>Classic Gold Ring</h3>
+                        <p>Minimal and modern design</p>
+                        <div class="price">NPR 1,899</div>
+                        <button class="add-cart" onclick="addToCart('Classic Gold Ring',1899)">
+                            ADD TO CART
+                        </button>
+                    </div>
+
+                </div>
+
+
+                <!-- Product 3 -->
+
+                <div class="product-card" data-category="earring">
+
+                    <div class="product-image">
+
+                        <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=600" alt="Elegant earrings">
+
+                        <button class="wishlist" onclick="toggleWishlist(this)">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+
+                    <div class="product-info">
+                        <h3>Golden Pearl Earrings</h3>
+                        <p>Perfect for special occasions</p>
+                        <div class="price">NPR 1,499</div>
+                        <button class="add-cart" onclick="addToCart('Golden Pearl Earrings',1499)">
+                            ADD TO CART
+                        </button>
+                    </div>
+
+                </div>
+
+
+                <!-- Product 4 -->
+
+                <div class="product-card" data-category="bracelet">
+
+                    <div class="product-image">
+
+                        <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=600" alt="Elegant bracelet">
+
+                        <button class="wishlist" onclick="toggleWishlist(this)">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+
+                    <div class="product-info">
+                        <h3>Modern Charm Bracelet</h3>
+                        <p>Simple and sophisticated</p>
+                        <div class="price">NPR 1,799</div>
+                        <button class="add-cart" onclick="addToCart('Modern Charm Bracelet',1799)">
+                            ADD TO CART
+                        </button>
+                    </div>
+
+                </div>
+
+
+                <!-- Product 5 -->
+
+                <div class="product-card" data-category="necklace">
+
+                    <div class="product-image">
+
+                        <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=600" alt="Statement necklace">
+
+                        <button class="wishlist" onclick="toggleWishlist(this)">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+
+                    <div class="product-info">
+                        <h3>Royal Statement Necklace</h3>
+                        <p>Inspired by timeless beauty</p>
+                        <div class="price">NPR 3,499</div>
+                        <button class="add-cart" onclick="addToCart('Royal Statement Necklace',3499)">
+                            ADD TO CART
+                        </button>
+                    </div>
+
+                </div>
+
+
+                <!-- Product 6 -->
+
+                <div class="product-card" data-category="ring">
+
+                    <div class="product-image">
+
+                        <img src="https://images.unsplash.com/photo-1603561596112-0a132b757442?w=600" alt="Fashion ring">
+
+                        <button class="wishlist" onclick="toggleWishlist(this)">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+
+                    <div class="product-info">
+                        <h3>Minimalist Fashion Ring</h3>
+                        <p>Designed for modern women</p>
+                        <div class="price">NPR 1,299</div>
+                        <button class="add-cart" onclick="addToCart('Minimalist Fashion Ring',1299)">
+                            ADD TO CART
+                        </button>
+                    </div>
+
+                </div>
+
+
+                <!-- Product 7 -->
+
+                <div class="product-card" data-category="earring">
+
+                    <div class="product-image">
+
+                        <img src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?w=600" alt="Gold earrings">
+
+                        <button class="wishlist" onclick="toggleWishlist(this)">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+
+                    <div class="product-info">
+                        <h3>Classic Hoop Earrings</h3>
+                        <p>Beautiful everyday accessory</p>
+                        <div class="price">NPR 999</div>
+                        <button class="add-cart" onclick="addToCart('Classic Hoop Earrings',999)">
+                            ADD TO CART
+                        </button>
+                    </div>
+
+                </div>
+
+
+                <!-- Product 8 -->
+
+                <div class="product-card" data-category="bracelet">
+
+                    <div class="product-image">
+
+                        <img src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?w=600" alt="Gold bracelet">
+
+                        <button class="wishlist" onclick="toggleWishlist(this)">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+
+                    <div class="product-info">
+                        <h3>Elegant Gold Bracelet</h3>
+                        <p>Modern luxury style</p>
+                        <div class="price">NPR 1,599</div>
+                        <button class="add-cart" onclick="addToCart('Elegant Gold Bracelet',1599)">
+                            ADD TO CART
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         MODERN ACCESSORIES
+    ========================================== -->
+
+    <section class="section-padding modern-section" id="modern">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                Modern <span class="gold-text">Essentials</span>
+            </h2>
+
+            <p class="section-subtitle">
+                Little details that complete your everyday look.
+            </p>
+
+            <div class="modern-grid">
+
+                <div class="modern-card">
+                    <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=700" alt="Elegant handbag">
+
+                    <div class="modern-info">
+                        <h3>Elegant Handbags</h3>
+                        <p>Modern handbags for your everyday lifestyle.</p>
+                        <a href="#contact" class="btn">EXPLORE</a>
+                    </div>
+                </div>
+
+                <div class="modern-card">
+                    <img src="https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=700" alt="Modern watch">
+
+                    <div class="modern-info">
+                        <h3>Luxury Watches</h3>
+                        <p>Classic timepieces with modern elegance.</p>
+                        <a href="#contact" class="btn">EXPLORE</a>
+                    </div>
+                </div>
+
+                <div class="modern-card">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=700" alt="Fashion watch">
+
+                    <div class="modern-info">
+                        <h3>Fashion Accessories</h3>
+                        <p>Complete your style with beautiful details.</p>
+                        <a href="#contact" class="btn">EXPLORE</a>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         OUR STORY
+    ========================================== -->
+
+    <section class="section-padding story" id="story">
+
+        <div class="container story-grid">
+
+            <div class="story-image">
+                <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=900" alt="Beautiful jewelry collection">
+            </div>
+
+            <div class="story-content">
+
+                <p class="small-title">
+                    WELCOME TO AURELIA
+                </p>
+
+                <h2>
+                    Beauty in Every
+                    <span class="gold-text">Detail.</span>
+                </h2>
+
+                <p>
+                    Aurelia Jewelry is inspired by the beauty
+                    of timeless fashion and the elegance of
+                    modern women.
+                </p>
+
+                <p>
+                    Our collection brings together classic
+                    designs and contemporary styles, making
+                    it easy to find jewelry that expresses
+                    your personality.
+                </p>
+
+                <p>
+                    From everyday essentials to special
+                    occasion pieces, we believe every
+                    moment deserves a little sparkle.
+                </p>
+
+                <a href="#contact" class="btn">
+                    GET IN TOUCH
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         NEPALI HERITAGE
+    ========================================== -->
+
+    <section class="section-padding heritage">
+
+        <div class="container heritage-content">
+
+            <p class="gold-text">
+                INSPIRED BY NEPAL
+            </p>
+
+            <h2>
+                A Touch of <span class="gold-text">Nepali Elegance</span>
+            </h2>
+
+            <p>
+                Nepal has a rich history of traditional
+                craftsmanship, beautiful ornaments and
+                meaningful jewelry. At Aurelia Jewelry,
+                we celebrate this cultural inspiration
+                while embracing modern fashion.
+                Our vision is to bring together traditional
+                beauty and contemporary elegance for
+                every generation.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         COLLECTION BANNER
+    ========================================== -->
+
+    <section class="collection-banner">
+
+        <div>
+
+            <p class="gold-text">
+                YOUR STYLE, YOUR STORY
+            </p>
+
+            <h2>
+                Shine in Your Own Way
+            </h2>
+
+            <p>
+                Discover jewelry that makes every moment special.
+            </p>
+
+            <a href="#products" class="btn">
+                DISCOVER MORE
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         TESTIMONIAL
+    ========================================== -->
+
+    <section class="section-padding testimonials">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                Customer <span class="gold-text">Love</span>
+            </h2>
+
+            <p class="section-subtitle">
+                Beautiful experiences matter to us.
+            </p>
+
+            <div class="testimonial-box">
+
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+
+                <i class="fas fa-quote-left"></i>
+
+                <p>
+                    "Beautiful designs, lovely packaging
+                    and such elegant pieces. I absolutely
+                    love my jewelry!"
+                </p>
+
+                <h4>Happy Customer</h4>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         NEWSLETTER
+    ========================================== -->
+
+    <section class="newsletter">
+
+        <div class="container">
+
+            <h2>
+                Stay in the <span class="gold-text">Loop</span>
+            </h2>
+
+            <p>
+                Subscribe for new collections, special offers
+                and jewelry inspiration.
+            </p>
+
+            <form class="newsletter-form" id="newsletterForm">
+
+                <input
+                    type="email"
+                    placeholder="Enter your email address"
+                    required
+                >
+
+                <button type="submit">
+                    SUBSCRIBE
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         CONTACT
+    ========================================== -->
+
+    <section class="section-padding" id="contact">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                Get in <span class="gold-text">Touch</span>
+            </h2>
+
+            <p class="section-subtitle">
+                We would love to hear from you.
+            </p>
+
+            <div class="contact-grid">
+
+                <div class="contact-details">
+
+                    <h3>Let's Connect</h3>
+
+                    <p>
+                        Have questions about our products,
+                        orders or collections?
+                        Send us a message.
+                    </p>
+
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Butwal, Lumbini Province, Nepal</span>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>info@aureliajewelry.com</span>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+977 98XXXXXXXX</span>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <span>Sunday - Friday | 10 AM - 6 PM</span>
+                    </div>
+
+                    <div class="social-links">
+
+                        <a href="#" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+
+                        <a href="#" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+
+                        <a href="#" aria-label="TikTok">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+
+                        <a href="#" aria-label="Pinterest">
+                            <i class="fab fa-pinterest-p"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <form class="contact-form" id="contactForm">
+
+                    <input
+                        type="text"
+                        placeholder="Your Name"
+                        required
+                    >
+
+                    <input
+                        type="email"
+                        placeholder="Your Email"
+                        required
+                    >
+
+                    <input
+                        type="text"
+                        placeholder="Subject"
+                        required
+                    >
+
+                    <textarea
+                        placeholder="Write your message here..."
+                        required
+                    ></textarea>
+
+                    <button class="btn" type="submit">
+                        SEND MESSAGE
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         FOOTER
+    ========================================== -->
+
+    <footer>
+
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <div class="footer-about">
+
+                    <div class="footer-logo">
+                        AURELIA<span>.</span>
+                    </div>
+
+                    <p>
+                        Discover elegant jewelry and
+                        beautiful accessories designed
+                        to make every moment shine.
+                        Inspired by timeless beauty
+                        and modern fashion in Nepal.
+                    </p>
+
+                    <div class="social-links">
+
+                        <a href="#">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+
+                        <a href="#">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+
+                        <a href="#">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h4>Quick Links</h4>
+
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#categories">Collections</a></li>
+                        <li><a href="#products">Jewelry</a></li>
+                        <li><a href="#modern">Accessories</a></li>
+                        <li><a href="#story">About Us</a></li>
+                    </ul>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h4>Customer Care</h4>
+
+                    <ul>
+                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="#contact">Delivery Information</a></li>
+                        <li><a href="#contact">Returns</a></li>
+                        <li><a href="#contact">Privacy Policy</a></li>
+                        <li><a href="#contact">Terms & Conditions</a></li>
+                    </ul>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h4>Our Collections</h4>
+
+                    <ul>
+                        <li><a href="#products">Necklaces</a></li>
+                        <li><a href="#products">Rings</a></li>
+                        <li><a href="#products">Earrings</a></li>
+                        <li><a href="#products">Bracelets</a></li>
+                        <li><a href="#modern">Accessories</a></li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <div class="copyright">
+                © 2026 Aurelia Jewelry Nepal. All Rights Reserved.
+                Designed with ♥ for elegance.
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ==========================================
+         SHOPPING CART SIDEBAR
+    ========================================== -->
+
+    <div class="cart-overlay" id="cartOverlay">
+
+        <div class="cart-sidebar">
+
+            <div class="cart-header">
+
+                <h3>Your Shopping Bag</h3>
+
+                <button class="close-cart" id="closeCart">
+                    <i class="fas fa-times"></i>
+                </button>
+
+            </div>
+
+            <div class="cart-items" id="cartItems">
+
+                <p>Your shopping bag is empty.</p>
+
+            </div>
+
+            <div class="cart-total" id="cartTotal">
+                Total: NPR 0
+            </div>
+
+            <button class="btn" style="width:100%" onclick="checkout()">
+                ORDER ON WHATSAPP
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- ==========================================
+         TOAST MESSAGE
+    ========================================== -->
+
+    <div class="toast" id="toast">
+        Added successfully!
+    </div>
+
+
+    <!-- ==========================================
+         BACK TO TOP
+    ========================================== -->
+
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+
+    <!-- ==========================================
+         JQUERY LIBRARY
+    ========================================== -->
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+
+    <!-- ==========================================
+         JAVASCRIPT
+    ========================================== -->
+
+    <script>
+
+    /* ==========================================
+       01. MOBILE NAVIGATION
+    ========================================== */
+
+    const menuToggle = document.getElementById("menuToggle");
+
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", function() {
+
+        navLinks.classList.toggle("active");
+
+        const icon = menuToggle.querySelector("i");
+
+        icon.classList.toggle("fa-bars");
+
+        icon.classList.toggle("fa-times");
+
+    });
+
+
+    /* Close menu after clicking a link */
+
+    document.querySelectorAll(".nav-links a").forEach(link => {
+
+        link.addEventListener("click", function() {
+
+            navLinks.classList.remove("active");
+
+        });
+
+    });
+
+
+    /* ==========================================
+       02. PRODUCT FILTER
+    ========================================== */
+
+    const filterButtons = document.querySelectorAll(".filter-btn");
+
+    const productCards = document.querySelectorAll(".product-card");
+
+    filterButtons.forEach(button => {
+
+        button.addEventListener("click", function() {
+
+            filterButtons.forEach(btn => {
+                btn.classList.remove("active");
+            });
+
+            this.classList.add("active");
+
+            const filter = this.dataset.filter;
+
+            productCards.forEach(card => {
+
+                if (
+                    filter === "all" ||
+                    card.dataset.category === filter
+                ) {
+
+                    card.style.display = "block";
+
+                } else {
+
+                    card.style.display = "none";
+
+                }
+
+            });
+
+        });
+
+    });
+
+
+    /* ==========================================
+       03. WISHLIST
+    ========================================== */
+
+    function toggleWishlist(button) {
+
+        button.classList.toggle("liked");
+
+        const icon = button.querySelector("i");
+
+        icon.classList.toggle("far");
+
+        icon.classList.toggle("fas");
+
+        if(button.classList.contains("liked")) {
+
+            showToast("Added to your favorites!");
+
+        } else {
+
+            showToast("Removed from favorites!");
+
+        }
+
+    }
+
+
+    /* ==========================================
+       04. SHOPPING CART
+    ========================================== */
+
+    let cart = [];
+
+
+    function addToCart(name, price) {
+
+        const existing = cart.find(item => item.name === name);
+
+        if(existing) {
+
+            existing.quantity++;
+
+        } else {
+
+            cart.push({
+                name: name,
+                price: price,
+                quantity: 1
+            });
+
+        }
+
+        updateCart();
+
+        showToast(name + " added to your bag!");
+
+    }
+
+
+    /* Update cart display */
+
+    function updateCart() {
+
+        const cartItems = document.getElementById("cartItems");
+
+        const cartCount = document.getElementById("cartCount");
+
+        const cartTotal = document.getElementById("cartTotal");
+
+        let total = 0;
+
+        let quantity = 0;
+
+        cartItems.innerHTML = "";
+
+        if(cart.length === 0) {
+
+            cartItems.innerHTML = "<p>Your shopping bag is empty.</p>";
+
+        }
+
+        cart.forEach((item, index) => {
+
+            total += item.price * item.quantity;
+
+            quantity += item.quantity;
+
+            const div = document.createElement("div");
+
+            div.className = "cart-item";
+
+            div.innerHTML = `
+                <div>
+                    <strong>${item.name}</strong>
+                    <p>NPR ${item.price.toLocaleString("en-IN")} × ${item.quantity}</p>
+                </div>
+
+                <button class="remove-item" onclick="removeItem(${index})">
+                    <i class="fas fa-trash"></i>
+                </button>
+            `;
+
+            cartItems.appendChild(div);
+
+        });
+
+        cartCount.textContent = quantity;
+
+        cartTotal.textContent = "Total: NPR " + total.toLocaleString("en-IN");
+
+    }
+
+
+    /* Remove products from cart */
+
+    function removeItem(index) {
+
+        cart.splice(index, 1);
+
+        updateCart();
+
+        showToast("Product removed!");
+
+    }
+
+
+    /* ==========================================
+       05. OPEN AND CLOSE CART
+    ========================================== */
+
+    const cartOverlay = document.getElementById("cartOverlay");
+
+    document.getElementById("openCart").addEventListener("click", function() {
+
+        cartOverlay.classList.add("show");
+
+    });
+
+    document.getElementById("closeCart").addEventListener("click", function() {
+
+        cartOverlay.classList.remove("show");
+
+    });
+
+    cartOverlay.addEventListener("click", function(event) {
+
+        if(event.target === cartOverlay) {
+
+            cartOverlay.classList.remove("show");
+
+        }
+
+    });
+
+
+    /* ==========================================
+       06. WHATSAPP CHECKOUT
+    ========================================== */
+
+    function checkout() {
+
+        if(cart.length === 0) {
+
+            showToast("Your shopping bag is empty!");
+
+            return;
+
+        }
+
+        let message = "Hello Aurelia Jewelry! I would like to order:\n\n";
+
+        let total = 0;
+
+        cart.forEach(item => {
+
+            message +=
+                item.name +
+                " - NPR " +
+                item.price +
+                " x " +
+                item.quantity +
+                "\n";
+
+            total += item.price * item.quantity;
+
+        });
+
+        message += "\nTotal: NPR " + total;
+
+        message += "\n\nPlease provide ordering details.";
+
+        // Replace with your actual WhatsApp number.
+        const phoneNumber = "97798XXXXXXXX";
+
+        const url =
+            "https://wa.me/" +
+            phoneNumber +
+            "?text=" +
+            encodeURIComponent(message);
+
+        window.open(url, "_blank");
+
+    }
+
+
+    /* ==========================================
+       07. TOAST NOTIFICATION
+    ========================================== */
+
+    function showToast(message) {
+
+        const toast = document.getElementById("toast");
+
+        toast.textContent = message;
+
+        toast.classList.add("show");
+
+        setTimeout(function() {
+
+            toast.classList.remove("show");
+
+        }, 2500);
+
+    }
+
+
+    /* ==========================================
+       08. NEWSLETTER FORM
+    ========================================== */
+
+    document.getElementById("newsletterForm").addEventListener("submit", function(event) {
+
+        event.preventDefault();
+
+        showToast("Thank you for subscribing!");
+
+        this.reset();
+
+    });
+
+
+    /* ==========================================
+       09. CONTACT FORM
+    ========================================== */
+
+    document.getElementById("contactForm").addEventListener("submit", function(event) {
+
+        event.preventDefault();
+
+        showToast("Thank you! Your message is ready to be connected.");
+
+        this.reset();
+
+    });
+
+
+    /* ==========================================
+       10. BACK TO TOP BUTTON
+    ========================================== */
+
+    const backToTop = document.getElementById("backToTop");
+
+    window.addEventListener("scroll", function() {
+
+        if(window.scrollY > 400) {
+
+            backToTop.classList.add("show");
+
+        } else {
+
+            backToTop.classList.remove("show");
+
+        }
+
+    });
+
+    backToTop.addEventListener("click", function() {
+
+        window.scrollTo({
+
+            top: 0,
+
+            behavior: "smooth"
+
+        });
+
+    });
+
+
+    /* ==========================================
+       11. JQUERY ANIMATIONS
+    ========================================== */
+
+    $(document).ready(function() {
+
+        /* Smooth navigation */
+
+        $("a[href^='#']").on("click", function(event) {
+
+            const target = $(this.getAttribute("href"));
+
+            if(target.length) {
+
+                event.preventDefault();
+
+                $("html, body").animate({
+
+                    scrollTop: target.offset().top - 75
+
+                }, 700);
+
+            }
+
+        });
+
+
+        /* Category hover effect */
+
+        $(".category-card").hover(
+
+            function() {
+
+                $(this).find("h3").css("color", "#e8d4a9");
+
+            },
+
+            function() {
+
+                $(this).find("h3").css("color", "#ffffff");
+
+            }
+
+        );
+
+
+        /* Product card animation */
+
+        $(".product-card").hide().each(function(index) {
+
+            $(this).delay(index * 100).fadeIn(500);
+
+        });
+
+    });
+
+
+    /* ==========================================
+       12. SEARCH FUNCTION
+    ========================================== */
+
+    function searchProducts() {
+
+        const search = prompt("Search for jewelry products:");
+
+        if(!search) return;
+
+        const query = search.toLowerCase();
+
+        let found = false;
+
+        productCards.forEach(card => {
+
+            const name = card.querySelector("h3").textContent.toLowerCase();
+
+            if(name.includes(query)) {
+
+                card.style.display = "block";
+
+                found = true;
+
+            } else {
+
+                card.style.display = "none";
+
+            }
+
+        });
+
+        document.getElementById("products").scrollIntoView({
+
+            behavior: "smooth"
+
+        });
+
+        if(!found) {
+
+            showToast("No matching products found!");
+
+        }
+
+    }
+
+
+    /* ==========================================
+       13. INITIALIZE WEBSITE
+    ========================================== */
+
+    document.addEventListener("DOMContentLoaded", function() {
+
+        updateCart();
+
+        console.log("Aurelia Jewelry Website Loaded Successfully!");
+
+    });
+
+
+    </script>
+
+</body>
+</html>
